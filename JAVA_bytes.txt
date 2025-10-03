@@ -1,0 +1,42 @@
+JDK - DEVELOPMENT kit
+JRE - runtime env
+JVM - Java Program
+
+JDK = JDE + DEVTOOLS
+
+java- execution 
+javac - compile  -> 1. syntax errors 2. byte code - which can be understand by JVM.
+
+variable - something which can change within range.  got reset if went out of range (upper bound and lower bound).
+
+1 byte- 8 bits  2^8 =  256  hence - 0-255   ->  255+1=0 ; 0-1=255: 
+
+1bit - 2^1 -> two numbers;
+2bit - 2^2 -> four numbers;
+
+Class :
+
+Stream: sequence of binary data
+javac - compile
+javac - execute
+javacp - list methods of class 
+
+command line inputs on start ;  pass after javac file_name here_write__input
+
+
+
+Exceptions : 
+1. java.lang.ClassNotFoundException
+2. index 0 out of bounds for length 0 
+
+ 
+byte : size-8bit ; range - (-128 to 127 )*including 0 
+
+
+resorce : keybioard,connection,files etc you need to close
+
+coupling
+collison
+encapsulation
+inheritence
+Polymorphism
